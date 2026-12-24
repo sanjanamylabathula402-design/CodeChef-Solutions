@@ -50,9 +50,9 @@ He can impress 4+8=12 girls if he runs at his best speed between the 2nd and the
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.11 s  
+**Runtime:** 0.16 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-24T05:43:40.107Z  
+**Submitted:** 2026-12-24T05:46:18.625Z  
 
 ```java
 import java.util.*;
